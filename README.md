@@ -961,6 +961,7 @@ Full List of Completed Projects in Numerical Order:
 3355. Zero Array Transformation I (Medium)
 3362. Zero Array Transformation III (Medium)
 3363. Find the Maximum Number of Fruits Collected (Hard)
+3364. Minimum Positive Sum Subarray (Easy)
 3370. Smallest Number With All Set Bits (Easy)
 3375. Minimum Operations to Make Array Values Equal to K (Easy)
 3379. Transformed Array (Easy)
