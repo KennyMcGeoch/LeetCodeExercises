@@ -808,6 +808,7 @@ Full List of Completed Projects in Numerical Order:
 2560. House Robber IV (Medium)
 2562. Find the Array Concatenation Value (Easy)
 2566. Maximum Difference by Remapping a Digit (Easy)
+2567. Minimum Score by Changing Two Elements (Medium)
 2570. Merge Two 2D Arrays by Summing Values (Easy)
 2574. Left and Right Sum Differences (Easy)
 2578. Split With Minimum Sum (Easy)
