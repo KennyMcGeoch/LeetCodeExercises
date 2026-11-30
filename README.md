@@ -539,6 +539,7 @@ Full List of Completed Projects in Numerical Order:
 1545. Find Kth Bit in Nth Binary String (Medium)
 1550. Three Consecutive Odds (Easy)
 1556. Thousand Separator (Easy)
+1357. Apply Discount Every n Orders (Medium)
 1561. Maximum Number of Coins You Can Get (Medium)
 1566. Detect Pattern of Length M Repeated K or More Times (Easy)
 1568. Minimum Number of Days to Disconnect Island (Hard)
