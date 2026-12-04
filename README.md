@@ -1043,6 +1043,7 @@ Full List of Completed Projects in Numerical Order:
 3871. Count Commas in Range II (Medium)
 3875. Construct Uniform Parity Array I (Easy)
 3876. Construct Uniform Parity Array II (Medium)
+3884. First Matching Character From Both Ends (Easy)
 3903. Smallest Stable Index I (Easy)
 3904. Smallest Stable Index II (Medium)
 3942. Minimum Operations to Sort a Permutation (Medium)
