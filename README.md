@@ -691,6 +691,7 @@ Full List of Completed Projects in Numerical Order:
 2075. Decode the Slanted Ciphertext (Medium)
 2078. Two Furthest Houses With Different Colors (Easy)
 2081. Sum of k-Mirror Numbers (Hard)
+2086. Minimum Number of Food Buckets to Feed the Hamsters (Medium)
 2089. Find Target Indices After Sorting Array (Easy)
 2091. Removing Minimum and Maximum From Array (Medium)
 2095. Delete the Middle Node of a Linked List (Medium)
