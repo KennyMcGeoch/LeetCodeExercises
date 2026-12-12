@@ -1032,6 +1032,7 @@ Full List of Completed Projects in Numerical Order:
 3723. Maximize Sum of Squares of Digits (Medium)
 3727. Maximum Alternating Sum of Squares (Medium)
 3731. Find Missing Elements (Easy)
+3732. Maximum Product of Three Elements After One Replacement (Medium)
 3736. Minimum Moves to Equal Array Elements III (Easy)
 3740. Minimum Distance Between Three Equal Elements I (Easy)
 3741. Minimum Distance Between Three Equal Elements II (Medium)
