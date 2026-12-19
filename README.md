@@ -658,6 +658,7 @@ Full List of Completed Projects in Numerical Order:
 1945. Sum of Digits of String After Convert (Easy)
 1946. Largest Number After Mutating Substring (Medium)
 1957. Delete Characters to Make Fancy String (Easy)
+1961. Check If String Is a Prefix of Array (Easy)
 1963. Minimum Number of Swaps to Make the String Balanced (Medium)
 1965. Employees With Missing Information (Easy)
 1967. Number of Strings That Appear as Substrings in Word (Easy)
