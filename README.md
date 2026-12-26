@@ -1046,6 +1046,7 @@ Full List of Completed Projects in Numerical Order:
 3783. Mirror Distance of an Integer (Easy)
 3789. Minimum Cost to Acquire Required Items (Medium)
 3838. Weighted Word Mapping (Easy)
+3842. Toggle Light Bulbs (Easy)
 3863. Minimum Operations to Sort a String (Medium)
 3867. Sum of GCD of Formed Pairs (Medium)
 3870. Count Commas in Range (Easy)
